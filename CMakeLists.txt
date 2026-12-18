@@ -24,7 +24,7 @@ set_property(DIRECTORY APPEND PROPERTY CMAKE_CONFIGURE_DEPENDS "${CMAKE_CURRENT_
 project(high_speed_platformer VERSION ${HSP_VERSION} LANGUAGES C CXX)
 
 # 0.1 is the first LibSaturn with the 2D runtime modules, LibSaturn::Sim2D and the stage2d tool.
-set(LIBSATURN_MIN_VERSION 0.1)
+set(LIBSATURN_MIN_VERSION 0.2)
 
 # The same package is found for both configurations: the host build compiles LibSaturn::Sim2D
 # (the hardware-free modules, shipped as sources) and the firmware build links LibSaturn::Saturn.
